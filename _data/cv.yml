@@ -6,124 +6,151 @@
     - name: Location
       value: Toronto, ON, Canada
     - name: Email
-      value: kina19131@gmail.com
+      value: kinakim79848@gmail.com
     - name: Website
       value: kina19131.github.io
+    - name: Google Scholar
+      value: <a href="https://scholar.google.com/citations?user=dsq9Bh8AAAAJ" target="_blank">Gi Yeon (Kina) Kim</a>
+
+- title: Research Interests
+  type: list
+  contents:
+    - Trustworthy and Reliable ML &middot; Continual Learning and Unlearning &middot; Interpretability &middot; Algorithmic Fairness
 
 - title: Education
   type: time_table
   contents:
-    - title: Bachelor of Applied Science, Engineering Science
+    - title: B.A.Sc. in Engineering Science
       institution: University of Toronto, Toronto, Canada
       year: 2019 - 2024
       description:
-        - Machine Learning Major
-        - Robotics Minor
+        - Machine Learning Major, Robotics Minor
+        - "Senior thesis (A+), supervised by Prof. Beno Benhabib: Urban search trajectory optimization for unmanned ground vehicles using deep RL and graph neural networks"
+        - "Final-year GPA: 3.85/4.00"
 
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
-    - title: Software Engineer, Machine Learning — Db2 Query Optimization
-      institution: IBM, Toronto, Canada
+    - title: Catastrophic Forgetting and Capability Recovery in LLMs
+      institution: Simon Fraser University, with <a href="https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html" target="_blank">Prof. Linyi Li</a>
       year: 2026 - Present
       description:
-        - Conducting an empirical study of how to represent and search large spaces of equivalent query transformations, comparing structured representations, learned embeddings, and optimization methods such as Bayesian optimization for integration into the Db2 query compiler.
-        - Building ML training infrastructure embedded within Db2 to support model training and deployment directly alongside the database engine.
+        - Comparing how SFT and GRPO affect previously learned capabilities in Qwen2.5-3B-Instruct.
+        - Testing whether lost capabilities are erased or only harder to elicit, using checkpoint-specific perturbations, Pass@k, and retraining recovery.
 
-    - title: Software Engineer, Machine Learning — Db2 on Cloud
-      institution: IBM, Toronto, Canada
-      year: 2024 - 2026
-      description:
-        - Built GVAE-based synthetic query generator producing variants of failing SQL queries, reducing regression bugs by 12%.
-        - Architected testing infrastructure for Db2 on Cloud across AWS and Azure, ensuring 99.9% reliability for 500+ enterprise customers.
-        - Designed RESTful API contracts and implemented backend services in Go/Ruby with gRPC-based dispatching for new cloud backup features.
-
-    - title: Research Collaborator, AI/ML Safety & Robustness
-      institution: <a href="https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html" target="_blank">Prof. Linyi Li</a>, Simon Fraser University
+    - title: AI for Query Optimization
+      institution: IBM, Toronto
       year: 2026 - Present
       description:
-        - Conducting ongoing research on AI/ML safety and robustness.
+        - Designing graph-based representations of SQL query structure for attention-based query optimization models.
+        - Using Bayesian optimization to pick query-specific rewrite rules from up to 2<sup>164</sup> configurations, cutting query execution time by 10% on average in a prototype.
 
-    - title: Research Collaborator
-      institution: <a href="https://scholar.google.ca/citations?user=chcz7RMAAAAJ&hl=ja" target="_blank">Dr. Shaina Raza</a>, Vector Institute
-      year: 2026
+    - title: Explaining Failures in LLM Agents
+      institution: Vector Institute, with <a href="https://scholar.google.ca/citations?user=chcz7RMAAAAJ&hl=ja" target="_blank">Dr. Shaina Raza</a>
+      year: 2025 - 2026
       description:
-        - Collaborated on applied AI research at the Vector Institute.
+        - Led the SHAP attribution analysis in a study comparing explanation methods for traditional and agentic AI systems; SHAP surfaced behaviours associated with agent failure but could not diagnose individual failures.
 
-    - title: Fellowship — Algorithmic Fairness & Responsible AI
-      institution: AI4Good Mila Lab, Toronto, Canada
+    - title: Fair AI Hiring (fAI), Applied ML Trainee
+      institution: AI4Good Lab (hosted by Mila), Toronto
       year: 2025
       description:
-        - Led FairAI initiative developing adversarial debiasing algorithms for ML-driven hiring systems, reducing demographic disparity by 35% with less than 2% accuracy loss.
-        - Secured $3,000 in competitive funding with endorsement from leading Mila researchers.
+        - Adapted a published adversarial debiasing method for occupation classification from short biographies, reducing the gender TPR gap by 23% on average for a 2% drop in accuracy.
+        - Presented findings at AI4Good Lab Demo Day to industry mentors and researchers from Mila and the Vector Institute.
 
-    - title: Data Scientist
-      institution: RBC, Toronto, Canada
+- title: Industry Experience
+  type: time_table
+  contents:
+    - title: Software Engineer, Applied ML — Db2 Query Compiler Optimization
+      institution: IBM, Toronto
+      year: 2025 - Present
+      description:
+        - Trained a syntax-aware GAN that generates 1,000+ valid SQL queries and a graph VAE that generates variants of failing queries, extending compiler testing beyond existing regression cases.
+        - Building ML training infrastructure for query optimization models inside the Db2 engine.
+
+    - title: Software Engineer, SaaS — Db2 on Cloud
+      institution: IBM, Toronto
+      year: 2024 - 2025
+      description:
+        - Built testing infrastructure across AWS and Azure for a managed database service used by 500+ customers.
+        - Designed REST APIs and Go/Ruby backend services with gRPC-based dispatching for cloud backups.
+
+    - title: Data Scientist (PEY Co-op)
+      institution: RBC, Toronto
       year: 2023
       description:
-        - Led end-to-end development of a customer churn prediction model achieving 0.87 AUC, identifying 5,000+ at-risk customers and informing a $1M retention campaign.
-        - Engineered scalable ETL pipelines processing 3M+ customer records daily, reducing data processing time by 30%.
+        - Built an end-to-end churn model (0.87 AUC) that flagged 3,000+ at-risk customers and informed a $1M retention campaign.
 
-    - title: Software Engineer, QA Machine Learning
-      institution: IBM, Toronto, Canada
+    - title: Software Engineer, Verification (PEY Co-op)
+      institution: IBM, Markham
       year: 2022 - 2023
       description:
-        - Developed GAN-based SQL query generator producing 1,000+ synthetic test cases, increasing edge-case detection by 15%.
-        - Implemented a Random Forest anomaly detection model on time-series system metrics, achieving 72% precision in predicting faults and reducing incident response time by 20%.
+        - Applied Isolation Forest anomaly detection to distributed Db2 logs for early detection of system failures.
+
+    - title: Autonomous Vehicle Engineer, 2D Object Detection
+      institution: aUToronto, University of Toronto
+      year: 2021 - 2023
+      description:
+        - Prototyped and helped deploy YOLOv2 as the vehicle's 2D object detector; contributed to OCR for reading road signs.
 
 - title: Publications
   type: time_table
   contents:
-    - title: <a href="/assets/pdf/ijcai26Jan20.pdf" target="_blank">Search and Human Perception of Creativity</a>
+    - title: <a href="https://openreview.net/forum?id=13ezEynCJp" target="_blank">Search Trees and Human Perception of Creativity</a>
+      year: 2027
+      description:
+        - "AAAI-27 Bridge: Modeling and Simulating Human Behavior in the Age of AI, to appear (non-archival)"
+        - K. Zaidi, J. Liu, M. Bakhtawar, J. Liang, A. Kabbara, <strong>K. Kim</strong>, R. Luo, M. Guerzhoy
+
+    - title: <a href="https://arxiv.org/abs/2602.06841" target="_blank">From Features to Actions — Explainability in Traditional and Agentic AI Systems</a>
       year: 2026
       description:
-        - IJCAI 2026 (under review)
-        - "Co-authors: Kamron Zaidi, Jiaying Liu, Minahil Bakhtawar, Jiadong Liang, Adam Kabbara, Kina Kim, Ronaldo Luo, Michael Guerzhoy"
-        - Empirical evidence that human perception of creativity in chess and Wordle correlates with the mathematical structure of the search problem being solved — deeper, more complex search trees lead to moves perceived as brilliant or creative.
+        - Future Technologies Conference (FTC 2026), to appear
+        - S. Chaduvula, J. Ho, <strong>K. Kim</strong>, A. Narayanan, M. Alinoori, M. Garg, D. Ramachandram, S. Raza
 
-    - title: From Features to Actions — Explainability in Traditional and Agentic AI Systems
-      year: 2026
+    - title: <a href="https://arxiv.org/abs/2411.18634" target="_blank">Semantic, Orthographic, and Phonological Biases in Humans' Wordle Gameplay</a>
+      year: 2025
       description:
-        - XAI 2026
-        - Proposed framework for evaluating explainability in agentic AI systems, comparing traditional feature attribution methods with action-based explanations.
+        - "Findings of the Association for Computational Linguistics: IJCNLP-AACL"
+        - J. Liang, A. Kabbara, J. Liu, R. Luo, <strong>K. Kim</strong>, M. Guerzhoy
 
+    - title: <a href="https://computationalcreativity.net/iccc25/accepted-papers/" target="_blank">Automatically Detecting Amusing Games in Wordle</a>
+      year: 2025
+      description:
+        - International Conference on Computational Creativity (ICCC), short paper
+        - R. Luo, G. Liang, C. Liu, A. Kabbara, M. Bakhtawar, <strong>K. Kim</strong>, M. Guerzhoy
+
+- title: Presentations
+  type: time_table
+  contents:
     - title: Semantic, Orthographic, and Morphological Biases in Humans' Wordle Gameplay
       year: 2025
       description:
-        - IJCNLP-AACL 2025
-        - "Co-authors: Jiadong Liang, Adam Kabbara, Jiaying Liu, Ronaldo Luo, Kina Kim, Michael Guerzhoy"
-        - Analyzed cognitive biases in word-guessing strategies using NLP and statistical modeling.
+        - AAAI-25 Undergraduate Consortium. Published in AI Matters 11(1), ACM SIGAI.
 
-    - title: Automatically Detecting Amusing Games in Wordle
+- title: Awards and Honours
+  type: time_table
+  contents:
+    - title: Youth Impact Challenge ($3,000), team grant
       year: 2025
-      description:
-        - ICCC 2025
-        - "Co-authors: Ronaldo Luo, Gary Liang, Cindy Liu, Adam Kabbara, Minahil Bakhtawar, Kina Kim, Michael Guerzhoy"
-        - Built GPT-3.5-based classifier to predict user amusement from 80k Reddit reactions, demonstrating computational creativity through humor detection.
-
-    - title: Urban Search Trajectories Optimization for Unmanned Ground Vehicle with Deep RL and GNN
-      year: 2024
-      description:
-        - Undergraduate Thesis, University of Toronto
-        - Developed DRL+GNN hybrid architecture for autonomous vehicle path planning in search operations.
+    - title: Dean's Honour List, University of Toronto
+      year: 2023 - 2024
 
 - title: Skills
   type: nested_list
   contents:
+    - title: Machine Learning
+      items:
+        - LLM Fine-tuning, Reinforcement Learning, Graph Neural Networks, Generative Modeling, Adversarial Debiasing, Explainability, Bayesian Optimization
+    - title: Applied ML
+      items:
+        - NLP, Computer Vision, Time-series Analysis, Anomaly Detection
+    - title: Programming
+      items:
+        - Python, C++, Go, Ruby, SQL
+    - title: Tools
+      items:
+        - PyTorch, Hugging Face Transformers, scikit-learn, Weights & Biases, Docker, Kubernetes, AWS, Azure, gRPC
     - title: Languages
       items:
-        - Python, Go, Ruby, SQL, Bash
-    - title: ML / AI
-      items:
-        - PyTorch, TensorFlow, scikit-learn
-        - GANs, VAEs, CNNs, RNNs, Transformers, LLMs
-        - Generative AI, Fairness & Bias Mitigation, Explainable AI
-        - Anomaly Detection, Predictive Analytics, Time Series Analysis
-    - title: Data & Analytics
-      items:
-        - Pandas, NumPy, Spark
-        - ETL Pipelines, Data Visualization (Matplotlib, Plotly)
-    - title: MLOps / DevOps
-      items:
-        - Docker, Kubernetes, AWS, Azure
-        - CI/CD (Jenkins), gRPC, REST APIs, Model Deployment
+        - English (Fluent), Korean (Fluent), Chinese (Intermediate)

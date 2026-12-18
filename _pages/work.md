@@ -11,7 +11,7 @@ nav_order: 3
 
   <!-- ── IBM: QUERY OPTIMIZATION ──────────────────────── -->
   <div class="proj-section">
-    <div class="proj-section-label">IBM &middot; Db2 Query Optimization &middot; Current</div>
+    <div class="proj-section-label">IBM &middot; Db2 Query Compiler Optimization &middot; 2025&ndash;present</div>
 
     <div class="proj-card">
       <div class="proj-card-header">
@@ -28,9 +28,17 @@ nav_order: 3
         <span class="proj-tag">Query Optimization</span>
         <span class="proj-tag">Learned Embeddings</span>
         <span class="proj-tag">Bayesian Optimization</span>
-        <span class="proj-tag">Cardinality Estimation</span>
+        <span class="proj-tag">Graph Representations</span>
+        <span class="proj-tag">GAN</span>
+        <span class="proj-tag">Graph VAE</span>
         <span class="proj-tag">ML Infrastructure</span>
         <span class="proj-tag">Db2</span>
+      </div>
+
+      <div class="proj-stats">
+        <div class="proj-stat"><span class="proj-stat-num">2<sup>164</sup></span><span class="proj-stat-lbl">rewrite configurations searched</span></div>
+        <div class="proj-stat"><span class="proj-stat-num">&minus;10%</span><span class="proj-stat-lbl">avg. query execution time (prototype)</span></div>
+        <div class="proj-stat"><span class="proj-stat-num">1,000+</span><span class="proj-stat-lbl">valid SQL queries generated</span></div>
       </div>
 
       <details class="proj-details">
@@ -38,10 +46,13 @@ nav_order: 3
         <div class="proj-details-body">
 
           <h5>Research</h5>
-          <p>Conducting an empirical study of how to represent and search large spaces of equivalent query transformations, comparing structured representations, learned embeddings, and optimization methods such as Bayesian optimization for integration into the Db2 query compiler.</p>
+          <p>Designing graph-based representations of SQL query structure for attention-based query optimization models. Using Bayesian optimization to pick query-specific rewrite rules from a search space of up to 2<sup>164</sup> configurations, which cut query execution time by 10% on average in a prototype.</p>
+
+          <h5>Generative testing</h5>
+          <p>Trained a syntax-aware GAN that generates 1,000+ syntactically valid SQL queries, and designed a graph VAE that generates variants of failing queries to check whether compiler fixes generalize beyond the original failure.</p>
 
           <h5>Engineering</h5>
-          <p>Building ML training infrastructure embedded within Db2 to support model training and deployment directly alongside the database engine.</p>
+          <p>Building ML training infrastructure for query optimization models inside the Db2 engine.</p>
 
           <h5>Why it matters</h5>
           <p>A query optimizer&rsquo;s plan is only as good as its row-count estimates. Traditional statistics assume columns are independent, so correlated predicates can throw estimates off by orders of magnitude. Learned models capture those correlations, and searching the space of query rewrites more effectively lets the compiler reach better plans.</p>
@@ -53,13 +64,13 @@ nav_order: 3
 
   <!-- ── ACADEMIC ─────────────────────────────────────── -->
   <div class="proj-section">
-    <div class="proj-section-label">Academic &middot; 2025</div>
+    <div class="proj-section-label">AI4Good Lab (hosted by Mila) &middot; 2025</div>
 
     <div class="proj-card">
       <div class="proj-card-header">
         <div class="proj-card-title-block">
           <div class="proj-card-title">fAI &mdash; Fair AI Hiring</div>
-          <div class="proj-card-sub">Adversarial debiasing system to detect and reduce gender bias in AI-powered resume screening. Built during AI4Good Mila Lab Fellowship.</div>
+          <div class="proj-card-sub">Adversarial debiasing to reduce gender bias in AI hiring models, adapted from published work on occupation classification from short biographies.</div>
         </div>
         <div class="proj-header-links">
           <a href="{{ '/assets/pdf/fai_slides.pdf' | relative_url }}" target="_blank" rel="noopener" class="proj-header-chip">Slides ↗</a>
@@ -74,9 +85,9 @@ nav_order: 3
       </div>
 
       <div class="proj-stats">
-        <div class="proj-stat"><span class="proj-stat-num">−23%</span><span class="proj-stat-lbl">demographic disparity</span></div>
-        <div class="proj-stat"><span class="proj-stat-num">&lt;2%</span><span class="proj-stat-lbl">accuracy lost</span></div>
-        <div class="proj-stat"><span class="proj-stat-num">$3K</span><span class="proj-stat-lbl">competitive funding</span></div>
+        <div class="proj-stat"><span class="proj-stat-num">&minus;23%</span><span class="proj-stat-lbl">gender TPR gap (avg.)</span></div>
+        <div class="proj-stat"><span class="proj-stat-num">2%</span><span class="proj-stat-lbl">accuracy cost</span></div>
+        <div class="proj-stat"><span class="proj-stat-num">$3K</span><span class="proj-stat-lbl">Youth Impact Challenge grant</span></div>
       </div>
 
       <details class="proj-details">
@@ -88,12 +99,15 @@ nav_order: 3
           <p>Only 15% of tech CEOs are women. Amazon built an AI screener trained on mostly male r&eacute;sum&eacute;s &mdash; it penalized terms like &ldquo;women&rsquo;s college.&rdquo; They scrapped it. We built fAI to fix this.</p>
 
           <h5>How it works</h5>
-          <p>Two models trained in opposition: a <strong>classifier</strong> that predicts profession from a r&eacute;sum&eacute;, and an <strong>adversary</strong> that tries to guess gender from the classifier&rsquo;s output. If the adversary succeeds, the classifier is penalized. Over training cycles, it learns to carry no gender signal. The adversary is removed &mdash; leaving a fairer model.</p>
+          <p>Two models trained in opposition: a <strong>classifier</strong> that predicts occupation from a short professional biography, and an <strong>adversary</strong> that tries to guess gender from the classifier&rsquo;s output. If the adversary succeeds, the classifier is penalized. Over training cycles, it learns to carry no gender signal. The adversary is removed &mdash; leaving a fairer model.</p>
 
           <h5>Platform</h5>
-          <p>Hiring teams upload their screening model &rarr; audit using Equal Opportunity and Equalized Odds metrics &rarr; debias via the adversarial pipeline &rarr; earn a Fair AI badge. Secured $3,000 in competitive funding and endorsement from leading researchers at Mila. Compliant with PIPEDA, CHRA, and the EU AI Act. Humans always make the final call.</p>
+          <p>Hiring teams upload their screening model &rarr; audit using Equal Opportunity and Equalized Odds metrics &rarr; debias via the adversarial pipeline &rarr; earn a Fair AI badge. Designed with PIPEDA, CHRA, and the EU AI Act in mind. Humans always make the final call.</p>
 
-          <p class="proj-team">Kina Kim, Fatima Masood, Shuting Xie, Iman Cheema, Aaina Garg &middot; AI4Good Mila Lab Fellowship &middot; Demo Day 2025</p>
+          <h5>Outcome</h5>
+          <p>Presented at AI4Good Lab Demo Day to researchers from Mila and the Vector Institute and industry mentors, and won a $3,000 Youth Impact Challenge team grant.</p>
+
+          <p class="proj-team">Kina Kim, Fatima Masood, Shuting Xie, Iman Cheema, Aaina Garg &middot; AI4Good Lab (hosted by Mila) &middot; Demo Day 2025</p>
         </div>
       </details>
     </div>
@@ -101,7 +115,7 @@ nav_order: 3
 
   <!-- ── IBM: DB2 ON CLOUD ────────────────────────────── -->
   <div class="proj-section">
-    <div class="proj-section-label">IBM &middot; Db2 on Cloud &middot; 2024&ndash;2026</div>
+    <div class="proj-section-label">IBM &middot; Db2 on Cloud &middot; 2024&ndash;2025</div>
 
     <!-- BYOC -->
     <div class="proj-card">
@@ -131,7 +145,7 @@ nav_order: 3
         <div class="proj-details-body">
 
           <h5>What I worked on</h5>
-          <p>Designed RESTful API contracts and implemented backend services in Go/Ruby with gRPC-based dispatching for new cloud backup features, enabling reliable database instance lifecycle management. Architected testing infrastructure for Db2 on Cloud across AWS and Azure, ensuring 99.9% reliability for enterprise database operations serving 500+ customers.</p>
+          <p>Designed REST APIs and Go/Ruby backend services with gRPC-based dispatching for cloud backup features. Built testing infrastructure for Db2 on Cloud across AWS and Azure, supporting a managed database service used by 500+ customers.</p>
 
           <h5>Architecture</h5>
           <div class="byoc-diagram-wrap">
@@ -257,10 +271,8 @@ nav_order: 3
 
       <div class="proj-tags">
         <span class="proj-tag">Python</span>
-        <span class="proj-tag">GAN</span>
-        <span class="proj-tag">Random Forest</span>
-        <span class="proj-tag">Anomaly Detection</span>
         <span class="proj-tag">Bash</span>
+        <span class="proj-tag">Backup &amp; Recovery</span>
         <span class="proj-tag">Db2</span>
       </div>
 
@@ -269,7 +281,7 @@ nav_order: 3
         <div class="proj-details-body">
 
           <h5>What I worked on</h5>
-          <p>Led development and delivery of fix patches to address customer-reported issues and improve feature reliability, ensuring smooth version control and dependency management by identifying and replacing outdated packages. Contributed to new feature development, including external backup capacity. Designed and implemented a GAN-based SQL query generator that produced 1,000+ synthetic test cases, expanding traditional testing coverage, increasing edge-case detection by 15%, and surfacing critical bugs in the Db2 query optimizer prior to production release.</p>
+          <p>Led development and delivery of fix patches to address customer-reported issues and improve feature reliability, ensuring smooth version control and dependency management by identifying and replacing outdated packages. Contributed to new features, including external backup capacity.</p>
 
           <h5>What the product does</h5>
           <ul>
@@ -283,6 +295,28 @@ nav_order: 3
       </details>
     </div>
 
+  </div>
+
+  <!-- ── aUToronto ────────────────────────────────────── -->
+  <div class="proj-section">
+    <div class="proj-section-label">aUToronto &middot; University of Toronto &middot; 2021&ndash;2023</div>
+
+    <div class="proj-card">
+      <div class="proj-card-header">
+        <div class="proj-card-title-block">
+          <div class="proj-card-title">2D Object Detection &mdash; Self-Driving Car Team</div>
+          <div class="proj-card-sub">Prototyped YOLOv2 as a candidate 2D object detector, made the case for adopting it, and helped implement it on the vehicle. Also contributed to an OCR algorithm for reading road signs.</div>
+        </div>
+      </div>
+
+      <div class="proj-tags">
+        <span class="proj-tag">Computer Vision</span>
+        <span class="proj-tag">Object Detection</span>
+        <span class="proj-tag">YOLO</span>
+        <span class="proj-tag">OCR</span>
+        <span class="proj-tag">Autonomous Vehicles</span>
+      </div>
+    </div>
   </div>
 
   <!-- ── UNIVERSITY OF WATERLOO ───────────────────────── -->

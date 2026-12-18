@@ -12,19 +12,20 @@ nav_order: 3
 <h2 class="research-heading">Ongoing research</h2>
 
 <div class="research-card">
-  <div class="research-title">Robustness and Catastrophic Forgetting in LLM Fine-Tuning</div>
+  <div class="research-title">Catastrophic Forgetting and Capability Recovery in LLMs</div>
   <div class="research-meta">with <a href="https://www.sfu.ca/fas/computing/people/faculty/faculty-members/linyi-li.html" target="_blank" rel="noopener">Prof. Linyi Li</a>, Simon Fraser University &middot; 2026&ndash;present</div>
   <ul>
-    <li>Designed an evaluation pipeline comparing SFT and GRPO to measure catastrophic forgetting during LLM adaptation.</li>
-    <li>Investigating whether weight-space movement and robustness to parameter perturbations can predict forgetting beyond behavioral performance and KL-based measures.</li>
+    <li>Comparing how SFT and GRPO affect previously learned capabilities in Qwen2.5-3B-Instruct.</li>
+    <li>Testing whether lost capabilities are erased or only harder to elicit, using checkpoint-specific perturbations, Pass@k, and retraining recovery.</li>
   </ul>
 </div>
 
 <div class="research-card">
-  <div class="research-title">Representing and Searching Query Transformation Spaces</div>
+  <div class="research-title">AI for Query Optimization</div>
   <div class="research-meta">IBM Db2 Query Optimization &middot; 2026&ndash;present</div>
   <ul>
-    <li>Empirical study of how to represent and search large spaces of equivalent query transformations, comparing structured representations, learned embeddings, and Bayesian optimization for integration into the Db2 query compiler.</li>
+    <li>Designing graph-based representations of SQL query structure for attention-based query optimization models.</li>
+    <li>Using Bayesian optimization to pick query-specific rewrite rules from up to 2<sup>164</sup> configurations, cutting query execution time by 10% on average in a prototype.</li>
   </ul>
 </div>
 
@@ -40,7 +41,7 @@ nav_order: 3
 
 </div>
 <div class="caption">
-    Interested in ML reliability, evaluation, robustness, and interpretability. If you'd like to collaborate, please reach out!
+    Interested in trustworthy and reliable ML: continual learning and unlearning, interpretability, and algorithmic fairness. If you'd like to collaborate, please reach out!
 </div>
 
 <style>

@@ -9,12 +9,12 @@ last_name: Kim
 contact_note: >
   Best way to reach me is via Email or Linkedin DM
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Kina Kim — software engineer and applied ML researcher at IBM.
+  Personal website of Kina Kim — software engineer working on applied ML at IBM, interested in trustworthy and reliable ML.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: Kina Kim, software engineer, machine learning, IBM, cloud, Db2, query optimization, learned cardinality estimation, applied ML, fairness AI, explainable AI, generative models
+keywords: Kina Kim, Gi Yeon Kim, machine learning, trustworthy ML, continual learning, catastrophic forgetting, LLM fine-tuning, model evaluation, machine unlearning, interpretability, algorithmic fairness, query optimization, IBM, Db2
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
